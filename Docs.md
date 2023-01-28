@@ -240,6 +240,28 @@ TIME GET [outputvarname]
 
 Replace `[outputvarname]` with the name of the var to store the current system time into.
 
+## Functions
+You can use functions to run the same code multiple times.
+### Function def
+Use to make a new functions
+```
+FNDEF [functionname]
+```
+Replace `[functionname]` with the name of the function you want to make.
+
+### Function end
+Use to end a function
+```
+FNEND
+```
+
+### Function Call
+Use to call a function
+```
+FNCALL [functionname]
+```
+Replace `[functionname]` with the name of the function to run.
+
 # Shell Command Options
 ## Interpret
 Use it to run your code EG:
