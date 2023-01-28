@@ -283,3 +283,21 @@ To get the current version of JBLUC
 ```
 ./JBLUC --version
 ```
+
+## Compile
+To compile your code
+```
+./JBLUC -c main.JBLUC build.cjbluc
+```
+
+## Run compiled code
+To run your compiled code
+```
+./JBLUC -rc build.cjbluc
+```
+
+## Debug compiled code
+To debug your compiled code
+```
+./JBLUC -drc build.cjbluc
+```
