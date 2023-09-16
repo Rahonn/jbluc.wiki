@@ -262,6 +262,12 @@ FNCALL [functionname]
 ```
 Replace `[functionname]` with the name of the function to run.
 
+## Interp
+A way to tell bluc what interpreter to use
+```
+INTERP jbluc
+```
+
 # Shell Command Options
 ## Interpret
 Use it to run your code EG:
